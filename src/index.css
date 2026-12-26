@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", "Avenir Next", Avenir, sans-serif;
+  color: #1e293b;
+  background: #fbfcfa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --mint: #10b981;
+  --mint-dark: #087b58;
+  --ink: #1e293b;
+  --muted: #6e7c8a;
+  --line: #e8ede9;
+  --paper: #fbfcfa;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+body, button, input, select { font-family: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { color: inherit; }
+a { color: inherit; text-decoration: none; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #6ee7b7; outline-offset: 3px; }
+::selection { background: #b8f5df; color: #13352b; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
