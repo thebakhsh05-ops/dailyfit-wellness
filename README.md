@@ -11,9 +11,9 @@ npm run dev
 
 Create a production build with `npm run build`.
 
-## Deploy to GitHub Pages
+## Deploy to Vercel
 
-The `Deploy to GitHub Pages` workflow publishes the production build when changes are pushed to `main`. It uses the `/dailyfit-wellness/` project-site base path and copies the app shell to `404.html` so calculator routes continue to load on refresh.
+Import `thebakhsh05-ops/dailyfit-wellness` in Vercel. The project uses Vite's default build command (`npm run build`) and output directory (`dist`). `vercel.json` rewrites direct calculator routes to the SPA entry point. Connect the `main` branch for automatic deploys on future pushes.
 
 ## Routes
 
